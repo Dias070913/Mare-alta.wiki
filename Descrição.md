@@ -5,3 +5,10 @@
 ### Justificativa:
 
    O nosso aplicativo é relevante para a área de história e economia. História pois explica a história das cidades litorâneas de São Paulo e economia porque o aplicativo incentiva e contribui para o turismo com as recomendações de lugares, hotéis, praias, cidades e etc.
+
+### Referências:
+
+   https://pt.m.wikipedia.org/wiki/Ubatuba,
+   https://pt.m.wikipedia.org/wiki/Santos,
+   https://pt.m.wikipedia.org/wiki/Guarujá,
+   https://pt.m.wikipedia.org/wiki/São_Sebastião_(São_Paulo).
