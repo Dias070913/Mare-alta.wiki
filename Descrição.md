@@ -1,6 +1,6 @@
 ### Proposta da aplicação
    
-   O nosso aplicativo tem como objetivo informar os usuários que vão utiliza-lo sobre o litoral do estado de São Paulo. Por enquanto, o aplicativo só fala sobre Guarujá, Santos, Ubatuba, São Sebastião. Cada cidade tem 3 tópicos: História, Locais para visitar e Hotéis.
+   O nosso aplicativo tem como objetivo informar os usuários que vão utiliza-lo sobre o litoral do estado de São Paulo. Por enquanto, o aplicativo só fala sobre Guarujá, Santos, Ubatuba, São Sebastião. Cada cidade tem 3 tópicos: Sua história, Locais para visitar e Hotéis para ficar.
 
 ### Justificativa
 
