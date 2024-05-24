@@ -10,7 +10,7 @@ Legenda:
 
   4 - AnimatedContainer: Cria um container que muda sua aparencia de forma animada. Ainda não usamos, mas deixamos aqui para caso atualizemos 
 
-  5 - IconButton: Cria um botão que exibe um ícone. Também ainda não usamos, mas deixamos para caso atualizemos
+  5 - IconButton: Cria um botão que exibe um ícone.
 
   6 - TextButton: Cria um botão com texto
 
