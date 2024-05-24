@@ -2,23 +2,21 @@
 
 Legenda:
 
-  1 - Text
+  1 - Text: Exibe texto na tela, aparecendo na maior parte dos elementos do aplicativo.
 
-  2 - Image
+  2 - Image: Exibe imagem na tela. Esse widget é fundamental para a criação de elementos visuais, como logos e fotos.
 
-  3 - GestureDetector
+  3 - GestureDetector: Ele detecta gestos e toques, podendo exibir uma informação ou tela assim que reconhecer um toque.
 
-  4 - AnimatedContainer
+  4 - AnimatedContainer: Cria um container que muda sua aparencia de forma animada. Ainda não usamos, mas deixamos aqui para caso atualizemos 
 
-  5 - IconButton
+  5 - IconButton: Cria um botão que exibe um ícone. Também ainda não usamos, mas deixamos para caso atualizemos
 
-  6 - TextButton
+  6 - TextButton: Cria um botão com texto
 
-  7 - Container
+  7 - Container: Widget que permite posicionar outros widgets dentro dele, como text e image. Também pode ser personalizado com altura, largura e etc.
 
-  8 - ListView
-
-  9 - AppBar
+  8 - AppBar: É o cabeçalho do aplicativo.
 
   
 
