@@ -126,7 +126,7 @@ Parâmetros:
 2 - height: 216px, width: 288px
 
 
-## # **Hotéis de Santos:**
+## **Hotéis de Santos:**
  
 ![imagem_2024-05-24_154932859](https://github.com/Dias070913/Mare-alta/assets/150251666/f4632ac6-1ea2-4b8b-af09-3ec079e5a0f3)
 
