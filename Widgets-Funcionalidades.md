@@ -59,6 +59,8 @@ Parâmetros:
 
 6 - height: 54px, width: 360px, radius: 30px, color: Colors.#889BFF
 
+8 - height: 52px, width: 360px, color: Colors.#008BD9
+
 --- 
 
 ##  **Guarujá:**
