@@ -65,7 +65,9 @@ Guarujá:
 
 ![imagem_2024-05-24_155803136](https://github.com/Dias070913/Mare-alta/assets/150251666/08d26d93-3f3f-48e7-ba21-211cfff1785c)
 
+7 - height: 80px, width: 324px, radius: 30px, color: Colors.#889BFF
 
+6 - height: 54px, width: 360px, radius: 30px, color: Colors.#889BFF
 
 História:
 
