@@ -69,6 +69,10 @@ Parâmetros:
 
 6 - height: 54px, width: 360px, radius: 30px, color: Colors.#889BFF
 
+1- font size: 28 
+
+2- height: 189px, width: 264px, radius: 30px
+
 
 
 # **História:**
@@ -133,6 +137,14 @@ Parâmetros:
 # **Ubatuba:**
 
 ![imagem_2024-05-24_155803136](https://github.com/Dias070913/Mare-alta/assets/150251666/c197e5d2-3e00-4324-b3d0-380a71ee35a0)
+
+7 - height: 80px, width: 324px, radius: 30px, color: Colors.#889BFF
+
+6 - height: 54px, width: 360px, radius: 30px, color: Colors.#889BFF
+
+1- font size: 28 
+
+2- height: 189px, width: 264px, radius: 30px
 
 
 
