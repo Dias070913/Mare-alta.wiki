@@ -101,23 +101,32 @@ Parâmetros:
 
 ![imagem_2024-05-24_154802242](https://github.com/Dias070913/Mare-alta/assets/150251666/06939838-7831-4517-8432-bb6d227a281f)
 
+2 - height: 189px, width: 264px, radius: 30px
 
 
 **História:**
 
 ![imagem_2024-05-24_154842725](https://github.com/Dias070913/Mare-alta/assets/150251666/0cdbe606-8e39-4df1-98c4-ed1b36289755)
 
+2 - height: 196px, width: 280px
+
+1 - font size: 40
+
+7- height: 54px, width: 360px
 
 
 **Locais para visitar:**
 
 ![imagem_2024-05-24_154913875](https://github.com/Dias070913/Mare-alta/assets/150251666/d4c3cd9e-2675-474d-9fda-effa733f6fb2)
 
+2 - height: 216px, width: 288px
 
 
 **Hotéis:**
 
 ![imagem_2024-05-24_154932859](https://github.com/Dias070913/Mare-alta/assets/150251666/f4632ac6-1ea2-4b8b-af09-3ec079e5a0f3)
+
+2 - height: 192px, width: 288px
 
 --- 
 
