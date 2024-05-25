@@ -57,6 +57,8 @@ Parâmetros:
 5 - icon: const Icon(Icons.arrow_back_rounded), onPressed: (){context,
                                                               MaterialPageRoute(builder: (context) => <Nome da tela anterior>())}
 
+6 - height: 54px, width: 360px, radius: 30px, color: Colors.#889BFF
+
 --- 
 
 Guarujá:
