@@ -86,11 +86,14 @@ Parâmetros:
 
 ![imagem_2024-05-24_154636099](https://github.com/Dias070913/Mare-alta/assets/150251666/3c57347b-074d-4d35-88b3-eec5dae411e3)
 
+2 - height: 216px, width: 288px
 
 
 **Hotéis:**
 
 ![imagem_2024-05-24_154650940](https://github.com/Dias070913/Mare-alta/assets/150251666/73e4fb61-cd57-4aee-b3f2-b3fef5ee1ff1)
+
+2 - height: 240px, width: 293px
 
 --- 
 
