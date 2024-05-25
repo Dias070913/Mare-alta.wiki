@@ -75,7 +75,7 @@ Parâmetros:
 
 
 
-# **História:**
+# **História do Guarujá:**
 
 ![imagem_2024-05-24_154621020](https://github.com/Dias070913/Mare-alta/assets/150251666/c5483d5d-ba96-4e57-89c4-6feb6de0597e)
 
@@ -86,14 +86,14 @@ Parâmetros:
 7- height: 54px, width: 360px
 
 
-# **Locais para visitar:**
+# **Locais para visitar em Guarujá:**
 
 ![imagem_2024-05-24_154636099](https://github.com/Dias070913/Mare-alta/assets/150251666/3c57347b-074d-4d35-88b3-eec5dae411e3)
 
 2 - height: 216px, width: 288px
 
 
-# **Hotéis:**
+# **Hotéis do Guarujá:**
 
 ![imagem_2024-05-24_154650940](https://github.com/Dias070913/Mare-alta/assets/150251666/73e4fb61-cd57-4aee-b3f2-b3fef5ee1ff1)
 
@@ -108,7 +108,7 @@ Parâmetros:
 2 - height: 189px, width: 264px, radius: 30px
 
 
-# **História:**
+# **História de Santos:**
 
 ![imagem_2024-05-24_154842725](https://github.com/Dias070913/Mare-alta/assets/150251666/0cdbe606-8e39-4df1-98c4-ed1b36289755)
 
@@ -119,15 +119,15 @@ Parâmetros:
 7- height: 54px, width: 360px
 
 
-# **Locais para visitar:**
+# **Locais para visitar em Santos:**
 
 ![imagem_2024-05-24_154913875](https://github.com/Dias070913/Mare-alta/assets/150251666/d4c3cd9e-2675-474d-9fda-effa733f6fb2)
 
 2 - height: 216px, width: 288px
 
 
-# **Hotéis:**
-
+# **Hotéis de Santos:**
+ 
 ![imagem_2024-05-24_154932859](https://github.com/Dias070913/Mare-alta/assets/150251666/f4632ac6-1ea2-4b8b-af09-3ec079e5a0f3)
 
 2 - height: 192px, width: 288px
@@ -148,7 +148,7 @@ Parâmetros:
 
 
 
-# **História:**
+# **História de Ubatuba:**
 
 ![imagem_2024-05-24_160650870](https://github.com/Dias070913/Mare-alta/assets/150251666/7cac94ad-82b3-421f-a77d-28521d3fde13)
 
@@ -159,14 +159,14 @@ Parâmetros:
 7- height: 54px, width: 360px
 
 
-# **Locais para visitar:**
+# **Locais para visitar em Ubatuba:**
 
 ![imagem_2024-05-24_161007010](https://github.com/Dias070913/Mare-alta/assets/150251666/0a7aa89b-4058-4e7e-a1af-419ca3bde709)
 
 2 - height: 209px, width: 288px
 
 
-# **Hotéis:**
+# **Hotéis de Ubatuba:**
 
 ![imagem_2024-05-24_161115618](https://github.com/Dias070913/Mare-alta/assets/150251666/7041c2e5-7e19-47e6-a41c-97548850d055)
 
@@ -187,7 +187,7 @@ Parâmetros:
 2- height: 189px, width: 264px, radius: 30px
 
 
-# **História:**
+# **História de São Sebastião:**
 
 ![imagem_2024-05-24_161231830](https://github.com/Dias070913/Mare-alta/assets/150251666/1e3f1db2-60ec-437b-ac0c-50379f50d9f7)
 
@@ -198,7 +198,7 @@ Parâmetros:
 7- height: 54px, width: 360px
 
 
-# **Locais para visitar:**
+# **Locais para visitar em São Sebastião:**
 
 ![imagem_2024-05-24_161242084](https://github.com/Dias070913/Mare-alta/assets/150251666/08ef9646-33a2-4f6a-8155-ff8a253436a3)
 
@@ -206,7 +206,7 @@ Parâmetros:
 
 
 
-# **Hotéis:**
+# **Hotéis de São Sebastião:**
 
 ![imagem_2024-05-24_161305424](https://github.com/Dias070913/Mare-alta/assets/150251666/713e80a5-71c3-4bf0-9e78-b499b918b494)
 
