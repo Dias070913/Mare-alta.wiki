@@ -81,7 +81,7 @@ Parâmetros:
 
 2 - height: 196px, width: 280px
 
-1 - font size: 40
+1 - font size: 16
 
 7- height: 54px, width: 360px
 
@@ -114,7 +114,7 @@ Parâmetros:
 
 2 - height: 196px, width: 280px
 
-1 - font size: 40
+1 - font size: 16
 
 7- height: 54px, width: 360px
 
@@ -152,17 +152,25 @@ Parâmetros:
 
 ![imagem_2024-05-24_160650870](https://github.com/Dias070913/Mare-alta/assets/150251666/7cac94ad-82b3-421f-a77d-28521d3fde13)
 
+2 - height: 232px, width: 271px
+
+1 - font size: 16
+
+7- height: 54px, width: 360px
 
 
 # **Locais para visitar:**
 
 ![imagem_2024-05-24_161007010](https://github.com/Dias070913/Mare-alta/assets/150251666/0a7aa89b-4058-4e7e-a1af-419ca3bde709)
 
+2 - height: 209px, width: 288px
 
 
 # **Hotéis:**
 
 ![imagem_2024-05-24_161115618](https://github.com/Dias070913/Mare-alta/assets/150251666/7041c2e5-7e19-47e6-a41c-97548850d055)
+
+2 - height: 194px, width: 288px
 
 --- 
 
@@ -170,20 +178,36 @@ Parâmetros:
 
 ![imagem_2024-05-24_161218630](https://github.com/Dias070913/Mare-alta/assets/150251666/d16c2799-1ea5-43ac-b288-fe3cb68c74cc)
 
+7 - height: 80px, width: 324px, radius: 30px, color: Colors.#889BFF
+
+6 - height: 54px, width: 360px, radius: 30px, color: Colors.#889BFF
+
+1- font size: 28 
+
+2- height: 189px, width: 264px, radius: 30px
 
 
 # **História:**
 
 ![imagem_2024-05-24_161231830](https://github.com/Dias070913/Mare-alta/assets/150251666/1e3f1db2-60ec-437b-ac0c-50379f50d9f7)
 
+2 - height: 232px, width: 271px
+
+1 - font size: 16
+
+7- height: 54px, width: 360px
 
 
 # **Locais para visitar:**
 
 ![imagem_2024-05-24_161242084](https://github.com/Dias070913/Mare-alta/assets/150251666/08ef9646-33a2-4f6a-8155-ff8a253436a3)
 
+2 - height: 209px, width: 288px
+
 
 
 # **Hotéis:**
 
 ![imagem_2024-05-24_161305424](https://github.com/Dias070913/Mare-alta/assets/150251666/713e80a5-71c3-4bf0-9e78-b499b918b494)
+
+2 - height: 194px, width: 288px
