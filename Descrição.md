@@ -9,6 +9,10 @@
 ### Referências
 
    https://pt.m.wikipedia.org/wiki/Ubatuba,
+   https://www.hotelcoquille.com/ubatuba,
    https://pt.m.wikipedia.org/wiki/Santos,
+   https://www.mpd.com.br/guia-de-bairros/sp/santos,
    https://pt.m.wikipedia.org/wiki/Guarujá,
-   https://pt.m.wikipedia.org/wiki/São_Sebastião_(São_Paulo).
+   https://cidades.ibge.gov.br/brasil/sp/guaruja/historico,
+   https://pt.m.wikipedia.org/wiki/São_Sebastião_(São_Paulo),
+   https://guia.melhoresdestinos.com.br/saosebastiao-239-c.html.
