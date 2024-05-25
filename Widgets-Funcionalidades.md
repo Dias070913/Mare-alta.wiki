@@ -70,11 +70,12 @@ Guarujá:
 6 - height: 54px, width: 360px, radius: 30px, color: Colors.#889BFF
 
 
----
+
 História:
 
 ![imagem_2024-05-24_154621020](https://github.com/Dias070913/Mare-alta/assets/150251666/c5483d5d-ba96-4e57-89c4-6feb6de0597e)
 
+2 - height: 196px, width: 280px
 
 
 Locais para visitar:
