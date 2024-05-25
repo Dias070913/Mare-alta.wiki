@@ -77,6 +77,10 @@ História:
 
 2 - height: 196px, width: 280px
 
+1 - font size: 40
+
+7- 
+
 
 Locais para visitar:
 
