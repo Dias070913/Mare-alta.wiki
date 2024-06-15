@@ -35,7 +35,7 @@ Texto em cima e um button que direciona para a página três: Locais para visita
 Texto em cima e um button que direciona para a página quatro: Hotéis
 
 
-#  Segunda página:
+#  Segunda página: História de São Sebastião:
 
 
 ## Appbar:
@@ -62,6 +62,19 @@ Container com texto descrevendo a história, borda infinity.double
 
 Outro container de título e mais dois de conteudo, similares aos vistos acima
 
+
+# Terceira página: Locais para visitar
+
+![imagens e containers](https://github.com/Dias070913/Mare-alta/assets/143332467/016e9eb0-2b2f-4d4b-aa9d-f11f3e5479eb)
+
+Essa página só possui containers indicando os nomes dos lugares e imagens.
+
+
+# Quarta página: Hotéis
+
+![terceira pag images](https://github.com/Dias070913/Mare-alta/assets/143332467/cdcc4db2-d84b-4b4f-84dc-88ece6910ec9)
+
+Essa página só possui containers indicando os nomes dos hotéis e imagens, seguindo o mesmo esquema da terceira página.
 
 
 
