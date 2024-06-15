@@ -36,7 +36,15 @@ Texto em cima e um button que direciona para a página três: Locais para visita
 Texto em cima e um button que direciona para a página quatro: Hotéis
 
 
+
 ## Segunda página:
+
+
+## Appbar:
+
+![Appbar2](https://github.com/Dias070913/Mare-alta/assets/143332467/56c585fa-b9e2-48af-b16e-794fbec1ced3)
+
+Cor azul, texto centralizado e ícone arrow
 
 
 
