@@ -50,6 +50,20 @@ Cor azul, texto centralizado e ícone arrow
 
 imagem e container de titulo
 
+## Container conteúdo 1:
+
+![container conteudo seg pag](https://github.com/Dias070913/Mare-alta/assets/143332467/af9e4176-3815-476b-bc66-dfc0f4a0cc97)
+
+Container com texto descrevendo a história, borda infinity.double
+
+## Container titulo e dois containers de conteúdo:
+
+![titulo e container](https://github.com/Dias070913/Mare-alta/assets/143332467/92652dc6-5a5f-4890-ab7f-8ad52494190a)
+
+Outro container de título e mais dois de conteudo, similares aos vistos acima
+
+
+
 
 
 
