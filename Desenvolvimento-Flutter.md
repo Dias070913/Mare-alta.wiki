@@ -77,6 +77,12 @@ Essa página só possui containers indicando os nomes dos lugares e imagens.
 Essa página só possui containers indicando os nomes dos hotéis e imagens, seguindo o mesmo esquema da terceira página.
 
 
+# Video do funcionamento do app:
+
+
+https://github.com/Dias070913/Mare-alta/assets/143332467/bd153fce-5130-428c-926e-3812f7a31968
+
+
 
 
 
