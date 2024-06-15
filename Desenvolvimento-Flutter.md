@@ -15,11 +15,25 @@ Inserção de um ícone arrow na AppBar usado para voltar. Utilizamos a cor azul
 Container em cor azul e formato circular usando border radius. Texto centralizado
 
 
-### Button:
+### Button 1:
 
 ![Button](https://github.com/Dias070913/Mare-alta/assets/143332467/1a757a47-e609-472f-8281-72081df1b631)
 
 Texto em cima e um button que direciona para a página dois: história de São Sebastião
+
+
+### Button 2:
+
+![button2](https://github.com/Dias070913/Mare-alta/assets/143332467/4a42ecc7-d249-4f72-a2aa-094fe1e43888)
+
+Texto em cima e um button que direciona para a página três: Locais para visitar
+
+
+### Button 3:
+
+![button3](https://github.com/Dias070913/Mare-alta/assets/143332467/868d4494-f03c-4f38-81f1-7c417d9b6f02)
+
+Texto em cima e um button que direciona para a página quatro: Hotéis
 
 
 
