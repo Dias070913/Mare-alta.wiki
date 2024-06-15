@@ -1,6 +1,5 @@
-#  Prints de códigos e prints das telas do projeto:
 
-## Primeira página:
+#  Primeira página:
 
 ### AppBar:
 
@@ -36,8 +35,7 @@ Texto em cima e um button que direciona para a página três: Locais para visita
 Texto em cima e um button que direciona para a página quatro: Hotéis
 
 
-
-## Segunda página:
+#  Segunda página:
 
 
 ## Appbar:
