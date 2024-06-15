@@ -46,6 +46,12 @@ Texto em cima e um button que direciona para a página quatro: Hotéis
 
 Cor azul, texto centralizado e ícone arrow
 
+## Container:
+
+![Container seg pag](https://github.com/Dias070913/Mare-alta/assets/143332467/d2c83992-2c69-4766-8f41-5cfbd5fc4344)
+
+imagem e container de titulo
+
 
 
 
