@@ -4,7 +4,7 @@
 
 ### Justificativa
 
-   O nosso aplicativo é relevante para a área de história e economia. História/Educação, pois explica a história das cidades litorâneas de São Paulo e Economia, porque o aplicativo incentiva e contribui para o turismo com as recomendações de lugares, hotéis, praias, cidades e etc.
+   O nosso aplicativo é relevante para a área de história e economia. História/Educação, pois explica a história das cidades litorâneas de São Paulo, demonstrando a ação portuguesa nos primeiros séculos do Brasil e a importância dos indígenas para a construção étnica-social das cidades. Também contribui para a Economia, porque o aplicativo o turismo ao recomendar locais para visitar em diversas cidades, além de apresentar hotéis com preços acessíveis, movimentando dinheiro e trazendo visitantes a quatro cidades litorâneas, ajudando o comércio local com vendas.
 
 ### Referências
 
