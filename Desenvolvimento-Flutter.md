@@ -7,12 +7,15 @@
 
 Inserção de um ícone arrow na AppBar usado para voltar. Utilizamos a cor azul e inserimos um título centralizado
 
+---
+
 ### Container:
 
 ![primeiro container](https://github.com/Dias070913/Mare-alta/assets/143332467/78bcbeeb-c66e-4ea5-aa88-78f9d3a72482)
 
 Container em cor azul e formato circular usando border radius. Texto centralizado
 
+---
 
 ### Button 1:
 
@@ -20,6 +23,7 @@ Container em cor azul e formato circular usando border radius. Texto centralizad
 
 Texto em cima e um button que direciona para a página dois: história de São Sebastião
 
+---
 
 ### Button 2:
 
@@ -27,6 +31,7 @@ Texto em cima e um button que direciona para a página dois: história de São S
 
 Texto em cima e um button que direciona para a página três: Locais para visitar
 
+---
 
 ### Button 3:
 
@@ -34,6 +39,7 @@ Texto em cima e um button que direciona para a página três: Locais para visita
 
 Texto em cima e um button que direciona para a página quatro: Hotéis
 
+---
 
 #  Segunda página: História de São Sebastião:
 
@@ -44,11 +50,15 @@ Texto em cima e um button que direciona para a página quatro: Hotéis
 
 Cor azul, texto centralizado e ícone arrow
 
+---
+
 ## Container:
 
 ![Container seg pag](https://github.com/Dias070913/Mare-alta/assets/143332467/d2c83992-2c69-4766-8f41-5cfbd5fc4344)
 
 imagem e container de titulo
+
+---
 
 ## Container conteúdo 1:
 
@@ -56,11 +66,14 @@ imagem e container de titulo
 
 Container com texto descrevendo a história, borda infinity.double
 
+---
+
 ## Container titulo e dois containers de conteúdo:
 
 ![titulo e container](https://github.com/Dias070913/Mare-alta/assets/143332467/92652dc6-5a5f-4890-ab7f-8ad52494190a)
 
 Outro container de título e mais dois de conteudo, similares aos vistos acima
+
 
 
 # Terceira página: Locais para visitar
