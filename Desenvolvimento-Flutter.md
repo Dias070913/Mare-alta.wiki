@@ -39,7 +39,6 @@ Texto em cima e um button que direciona para a página três: Locais para visita
 
 Texto em cima e um button que direciona para a página quatro: Hotéis
 
----
 
 #  Segunda página: História de São Sebastião:
 
