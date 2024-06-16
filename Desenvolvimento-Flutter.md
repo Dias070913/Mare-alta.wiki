@@ -89,6 +89,7 @@ Essa página só possui containers indicando os nomes dos lugares e imagens.
 
 Essa página só possui containers indicando os nomes dos hotéis e imagens, seguindo o mesmo esquema da terceira página.
 
+---
 
 # Video do funcionamento do app:
 
