@@ -39,6 +39,11 @@ Texto em cima e um button que direciona para a página três: Locais para visita
 
 Texto em cima e um button que direciona para a página quatro: Hotéis
 
+---
+
+Print Primeira tela:
+![Print 1](https://github.com/Dias070913/Mare-alta/assets/143332467/765bd1ce-63fa-41b9-a609-31675e84d9f7)
+
 
 #  Segunda página: História de São Sebastião:
 
@@ -73,6 +78,10 @@ Container com texto descrevendo a história, borda infinity.double
 
 Outro container de título e mais dois de conteudo, similares aos vistos acima
 
+---
+
+Print Segunda tela:
+![print 2](https://github.com/Dias070913/Mare-alta/assets/143332467/2da7a550-8ac1-4198-b452-6b94dfc5d9c6)
 
 
 # Terceira página: Locais para visitar
@@ -81,12 +90,22 @@ Outro container de título e mais dois de conteudo, similares aos vistos acima
 
 Essa página só possui containers indicando os nomes dos lugares e imagens.
 
+---
+
+Print Terceira Tela:
+![print 3](https://github.com/Dias070913/Mare-alta/assets/143332467/6690d81b-0b60-4806-8107-a86b0efcb4b2)
+
 
 # Quarta página: Hotéis
 
 ![terceira pag images](https://github.com/Dias070913/Mare-alta/assets/143332467/cdcc4db2-d84b-4b4f-84dc-88ece6910ec9)
 
 Essa página só possui containers indicando os nomes dos hotéis e imagens, seguindo o mesmo esquema da terceira página.
+
+---
+
+Print Quarta tela:
+![print 4](https://github.com/Dias070913/Mare-alta/assets/143332467/438e6ad7-7bd6-4108-8704-4662770605ae)
 
 ---
 
